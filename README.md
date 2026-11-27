@@ -1,26 +1,17 @@
 # Arta Blockchain Whitepaper
 
-This repository contains the official whitepaper and research documentation for the Arta Blockchain protocol.
+Official whitepaper and research documentation for the Arta Blockchain protocol,
+maintained by ArtaBlockchain Team.
 
-Arta Blockchain is an open infrastructure project focused on building modular digital asset systems and cross-chain financial infrastructure.
+## Documents
 
-## Whitepaper
+- [`ArtaBlockchain_Whitepaper_v2.0.pdf`](./ArtaBlockchain_Whitepaper_v2.0.pdf) — full whitepaper (English)
 
-The whitepaper describes:
-
-• Arta blockchain architecture  
-• ART20 token standard  
-• validator staking model  
-• network consensus design  
-• ecosystem architecture  
-
-## Repository Structure
-
-whitepaper/
-docs/
-research/
+Arta Blockchain is an open infrastructure project focused on building modular digital asset
+systems and cross-chain financial infrastructure.
 
 ## Links
 
-Main organization:
-https://github.com/artablok
+- Ecosystem overview: [arta-core](https://github.com/artablok/arta-core)
+- Website: https://artablockchain.in
+- Official GitHub profile: https://github.com/artablok
